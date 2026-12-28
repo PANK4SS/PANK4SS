@@ -61,7 +61,7 @@
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://github-readme-streak-stats-one-rust-44.vercel.app/?user=PANK4SS&theme=transparent&hide_border=true&background=00000000&stroke={{ACCENT}}&ring={{ACCENT}}&fire={{ACCENT}}&currStreakLabel={{ACCENT}}&sideNums={{ACCENT}}&currStreakNum={{ACCENT}}&sideLabels={{ACCENT}}&dates={{ACCENT}}" alt="GitHub Streak" width="100%">
+<img src="stats/streak.svg" alt="GitHub Streak" width="100%">
 
 </td>
 </tr>
@@ -74,12 +74,12 @@
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="https://github-readme-stats-iota-ebon-40.vercel.app/api?username=PANK4SS&show_icons=true&hide_border=true&bg_color=00000000&title_color={{ACCENT}}&icon_color={{ACCENT}}&text_color={{ACCENT}}" alt="GitHub Stats" width="100%">
+<img src="stats/overview.svg" alt="GitHub Stats" width="100%">
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://github-readme-stats-iota-ebon-40.vercel.app/api/top-langs/?username=PANK4SS&layout=compact&hide_border=true&bg_color=00000000&title_color={{ACCENT}}&text_color={{ACCENT}}&langs_count=8" alt="Top Languages" width="100%">
+<img src="stats/languages.svg" alt="Top Languages" width="100%">
 
 </td>
 </tr>
@@ -89,5 +89,5 @@
 <br>
 
 <p align="center">
-  <img src="https://pank4ss-activity-graph.vercel.app/graph?username=PANK4SS&bg_color=00000000&color={{ACCENT}}&line={{ACCENT}}&point={{ACCENT}}&area=true&area_color={{ACCENT}}&hide_border=true&custom_title=Contribution%20Evolution" alt="Contribution Evolution" width="100%">
+  <img src="stats/activity.svg" alt="Contribution Evolution" width="100%">
 </p>
