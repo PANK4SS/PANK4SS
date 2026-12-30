@@ -35,8 +35,8 @@ The script fails rather than writing a broken README if an asset is missing.
    LABEL=<Readable Name>
    ACCENT=RRGGBB
    ```
-   `ACCENT` is a bare hex value, no `#`: it is injected into the SVG assets, the
-   streak card, the stats cards and the activity graph.
+   `ACCENT` is a bare hex value, no `#`: it is injected into the SVG assets and
+   the stats cards.
 3. Copy `Motif.svg` and `Typing.svg` from another theme and swap the accent:
    ```bash
    sed 's/#BDF400/#<ACCENT>/g' themes/default/Motif.svg > themes/<name>/Motif.svg

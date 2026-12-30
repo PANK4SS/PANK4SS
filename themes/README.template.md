@@ -54,14 +54,12 @@
 
 <img src="https://skillicons.dev/icons?i=angular,java,spring,postgres,mysql" />
 
+</td>
+<td width="50%" valign="top">
+
 **Also Comfortable With**
 
 <img src="https://skillicons.dev/icons?i=python,flask,mongodb,react" />
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<img src="stats/streak.svg" alt="GitHub Streak" width="100%">
 
 </td>
 </tr>
@@ -84,10 +82,3 @@
 </td>
 </tr>
 </table>
-
-<br>
-<br>
-
-<p align="center">
-  <img src="stats/activity.svg" alt="Contribution Evolution" width="100%">
-</p>
